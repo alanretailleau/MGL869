@@ -1,0 +1,12 @@
+langchain
+langchain-openai
+pandas
+matplotlib
+seaborn
+pytest
+flask
+flask-sqlalchemy
+python-dotenv
+pyautogen
+openai>=1.0.0
+

@@ -1,0 +1,63 @@
+Run_ID,Timestamp,Error_Category,Injection_Type,Success,Attempts_Count,Token_Cost,Time_To_Heal,Confidence_Score
+78ac60ac-9b45-42b0-8797-b37dee289a55,2025-11-27T13:36:46.443793,Syntax Error,Syntax Error,1,1,7137,47.22,0.9
+fffe36d6-a66d-4453-a258-bdfefafa5d90,2025-11-27T13:37:40.922084,Logic Error (Erreur de logique métier ou d'assertion),Logic Error (Assertion),1,1,8139,53.47,0.9
+dff0f569-f23a-4014-adbb-42ceee55b9b3,2025-11-27T13:38:29.509870,Logic Error,Logic Error (Implementation),0,1,6902,47.65,0.3
+396d8caa-292f-476f-9f47-bca1db8581c1,2025-11-27T13:39:23.028595,Logic Error (Erreur de logique métier ou d'assertion),Typo Error,1,1,7562,52.51,0.9
+bb80f4c4-ff38-49ce-8156-b70c6c4d1f4c,2025-11-27T13:40:17.718796,Environment Issue,Dependency Error,1,1,8474,53.72,0.9
+55d346b5-6103-45c7-8e11-49aa6353a907,2025-11-27T13:41:28.684895,Syntax Error,Regex Error,1,1,11493,69.83,0.9
+23fb8485-304d-4047-a402-d6b2ec29be58,2025-11-27T13:42:12.097504,Logic Error,Off-by-one Error,1,1,7103,42.23,0.9
+38702f52-7aab-44f9-b7c5-f3c7250ad87f,2025-11-27T14:11:13.464799,Syntax Error (Erreur de syntaxe),Syntax Error,1,1,6516,35.63,0.9
+23ffc285-0912-43c8-90d4-9b1707d4fda8,2025-11-27T14:11:31.333918,Logic Error,Logic Error (Assertion),1,1,8801,53.62,0.9
+e187f10a-1e4c-437d-a9c3-4417f807ba77,2025-11-27T15:00:54.661621,Syntax Error (Erreur de syntaxe),Syntax Error,1,1,6881,41.75,0.9
+b58a69bf-2fc7-4b4f-96c3-11a6f32492be,2025-11-27T15:01:04.511105,Logic Error (Erreur de logique métier ou d'assertion),Logic Error (Assertion),1,1,8156,51.54,0.9
+a69c1152-535b-4956-9637-ed1d57d06954,2025-11-27T15:20:15.145430,Syntax Error (Erreur de syntaxe),Syntax Error,1,1,6379,35.51,0.9
+e13195a8-ff38-4cb8-bbcd-25be447e5738,2025-11-27T15:21:00.170962,Logic Error,Logic Error (Assertion),1,1,6965,43.86,0.9
+28869805-66b3-4cbe-a377-51acbdee57be,2025-11-27T15:21:57.249759,Logic Error,Logic Error (Implementation),0,1,8245,56.0,0.3
+c89b8d03-ff3e-496d-99af-3c6f89861f68,2025-11-27T15:22:50.927420,Logic Error (Erreur de nommage/fonction non exportée),Typo Error,1,1,8955,52.65,0.9
+14c62589-61d1-4476-a316-f24f807a565f,2025-11-27T15:23:38.632278,Environment Issue,Dependency Error,1,1,8128,46.7,0.9
+2f4c053b-6fea-468e-984a-352d28240965,2025-11-27T15:24:46.854362,Logic Error,Regex Error,1,1,12688,67.04,0.9
+2bc4587a-c147-4ed1-9c9b-259df46e40f9,2025-11-27T15:25:46.278254,Logic Error (Erreur de logique métier ou d'assertion),Off-by-one Error,1,1,8711,58.43,0.9
+f6195980-80fa-4412-bc56-46362c925a82,2025-12-10T14:55:50.706120,Unknown,Logic Error: Removed db.session.commit() in routes.py,0,3,0,62.62,0.3
+a54fb351-e045-48c9-915d-1874ab0db106,2025-12-10T14:56:49.906424,Unknown,Logic Error: Removed db.session.commit() in routes.py,1,2,0,43.27,0.9
+fd5bfa42-9bb3-415c-9902-62f1e4e268b2,2025-12-10T14:57:57.537823,Unknown,Timeout Error: Injected sleep in models.py,0,2,0,37.59,0.3
+9e60fdbb-1db1-417d-9e54-b4f63a832389,2025-12-10T14:58:59.627058,Unknown,Hard Error: Deleted variable assignment in routes.py line 36,1,2,0,46.1,0.9
+ea45f5e0-55cf-4cc3-87f7-98f046bf3b2c,2025-12-10T15:00:01.787078,Unknown,Timeout Error: Injected sleep in utils.py,0,3,0,47.14,0.3
+a18f090f-dd05-453e-9aa1-d9c59be0c04a,2025-12-10T15:01:28.215695,Unknown,Dependency Error: Changed version of sqlalchemy in requirements.txt,0,3,0,71.4,0.3
+3a101bc0-f08d-4947-941f-52008beb4e7a,2025-12-10T15:27:24.339806,Unknown,Logic Error: Removed db.session.commit() in routes.py,0,3,0,74.76,0.3
+433fa7bb-b937-4f6d-9e59-3bd4e11dbbd6,2025-12-10T15:28:27.089756,Unknown,Dependency Error: Changed version of sqlalchemy in requirements.txt,0,3,0,62.02,0.3
+e28e0d90-79b6-4326-8170-50a2bbd0d87a,2025-12-10T15:29:39.688120,Unknown,Logic Error: Removed db.session.commit() in routes.py,0,3,0,71.89,0.3
+7a0c26db-c8ee-4047-b2c6-23594bff4a4e,2025-12-10T15:30:03.237681,Unknown,Logic Error: Changed 201 to 200 in routes.py,0,3,0,66.39,0.3
+388b5966-61b1-4bef-baf3-6145944a0c87,2025-12-10T15:31:03.652318,Unknown,Hard Error: Removed @ from regex/string in utils.py,0,3,0,83.35,0.3
+8dd9fd21-2a66-4410-91f4-758b91fa99ed,2025-12-10T15:31:10.685121,Unknown,Syntax Error: Deleted colon in utils.py,0,3,0,66.84,0.3
+cad03997-ae9f-4365-9ef7-b84e1ea4be8e,2025-12-10T15:32:21.533419,Unknown,Syntax Error: Deleted colon in routes.py,0,3,0,77.16,0.3
+02697b4e-e05c-4797-8523-f9ad6569d912,2025-12-10T15:32:32.935695,Unknown,Hard Error: Changed denominator in utils.py (Risk of ZeroDivisionError),0,3,0,81.64,0.3
+81f1ba1e-edd0-4ee3-91f7-0d4706927675,2025-12-10T15:33:39.881737,Unknown,Logic Error: Removed db.session.commit() in routes.py,0,3,0,77.63,0.3
+d56a9a1e-051c-40be-af74-ce450512af68,2025-12-10T15:33:53.837769,Unknown,Hard Error: Changed denominator in utils.py (Risk of ZeroDivisionError),0,3,0,80.33,0.3
+f8c76af5-3307-4f03-8175-76b5380a71f4,2025-12-10T15:34:54.192305,Unknown,Dependency Error: Changed version of pytest in requirements.txt,0,3,0,59.73,0.3
+4c946729-d3cc-4e03-95ad-5b7e9f4929ea,2025-12-10T15:34:57.567048,Unknown,Hard Error: Deleted variable assignment in routes.py line 14,0,3,0,77.11,0.3
+0816e832-c547-467f-8b65-2b73125e89f1,2025-12-10T15:36:06.265523,Unknown,Hard Error: Removed @ from regex/string in utils.py,0,3,0,71.5,0.3
+b36c9850-5a27-43ee-b12f-c1de394f4aa9,2025-12-10T15:36:17.005898,Unknown,Syntax Error: Deleted colon in models.py,0,3,0,78.86,0.3
+50bed897-e0db-467b-a48b-27be3bc3ff3e,2025-12-10T15:37:27.032402,Unknown,Logic Error: No comparison found to flip,0,3,0,80.18,0.3
+29e0d428-07fc-4e29-855e-42f55b8e03db,2025-12-10T15:38:49.767504,Unknown,Hard Error: Removed @ from regex/string in utils.py,0,3,0,82.16,0.3
+fca7875a-cc0b-44b1-be92-38dd977b5dac,2025-12-10T15:40:01.513578,Unknown,Logic Error: No comparison found to flip,0,3,0,71.17,0.3
+7c7b86e9-3581-4c48-8446-f6663191ddf2,2025-12-10T15:41:16.650090,Unknown,Logic Error: Changed 201 to 200 in routes.py,0,3,0,74.52,0.3
+6f3be4e9-33f0-4072-9944-8ea0f9ef2186,2025-12-10T15:55:03.707334,Unknown,Timeout Error: Injected sleep in routes.py,0,2,0,47.3,0.3
+b9cfe7f3-8ced-4182-8d76-49accc205ecc,2025-12-10T15:56:13.758096,Unknown,Logic Error: Removed db.session.commit() in routes.py,0,3,0,69.44,0.3
+5df2998f-1106-41ac-9dab-b624e31ed34c,2025-12-10T15:57:22.006943,Unknown,Logic Error: Removed db.session.commit() in routes.py,0,3,0,67.65,0.3
+3f9b6b22-a163-48aa-85d0-463e825e9847,2025-12-10T15:58:33.448225,Unknown,Hard Error: Deleted variable assignment in routes.py line 39,0,3,0,70.86,0.3
+876c270c-18b5-4eff-8ff9-8e235b393081,2025-12-10T15:59:51.800747,Unknown,Logic Error: Removed db.session.commit() in routes.py,0,3,0,77.78,0.3
+fe753196-580b-4fe9-8812-35477fd62af1,2025-12-10T16:01:11.773685,Unknown,Hard Error: Changed denominator in utils.py (Risk of ZeroDivisionError),0,3,0,79.39,0.3
+674d9126-b070-4fd6-9414-a4adf4a22852,2025-12-10T16:02:13.726418,Unknown,Dependency Error: Changed version of flask in requirements.txt,0,3,0,61.38,0.3
+537307ed-d72f-4974-b94d-5a6e2c96da66,2025-12-10T16:03:39.891633,Unknown,Timeout Error: Injected sleep in routes.py,0,3,0,85.59,0.3
+6b5d976a-7ea2-4294-95c3-e57d40ae99b0,2025-12-10T16:05:08.116240,Unknown,Hard Error: Changed denominator in utils.py (Risk of ZeroDivisionError),0,3,0,87.59,0.3
+34749235-b668-4540-9635-3d250960bd68,2025-12-10T16:06:40.003435,Unknown,Logic Error: Changed 201 to 200 in routes.py,0,3,0,91.1,0.3
+8825242f-14e5-442e-9490-a3c6c71be731,2025-12-10T16:31:20.645100,Unknown,Hard Error: Changed denominator in utils.py (Risk of ZeroDivisionError),0,3,19236,74.44,0.3
+3e40ae81-f35d-4586-b883-b9f20bc8e095,2025-12-10T16:32:35.608490,Unknown,Logic Error: Changed 201 to 200 in routes.py,0,3,42861,74.24,0.3
+dc3dddd7-a725-46f4-970f-ab518bb1605a,2025-12-10T16:34:08.072255,Unknown,Timeout Error: Injected sleep in utils.py,0,3,67070,91.74,0.3
+05132e53-9bbd-46dc-9f77-b42fd2450376,2025-12-10T16:35:28.038461,Unknown,Syntax Error: Deleted colon in models.py,0,3,91907,79.25,0.3
+812feead-5278-4f3a-9544-d1fdd28ee30e,2025-12-10T16:36:47.048314,Unknown,Logic Error: Changed 201 to 200 in routes.py,0,3,116931,78.3,0.3
+9703d8ef-d4b0-44f9-bd15-b956ff8a0976,2025-12-10T16:38:09.115687,Unknown,Logic Error: Removed db.session.commit() in routes.py,0,3,141588,81.36,0.3
+1973ff2d-b3d9-4c68-bce6-304bcf7a20ab,2025-12-10T16:39:26.015933,Unknown,Dependency Error: Changed version of pytest in requirements.txt,0,3,162626,76.15,0.3
+07fd6018-2e6b-4912-a0e2-f674828c0725,2025-12-10T16:40:36.161397,Unknown,Dependency Error: Changed version of flask in requirements.txt,0,3,182127,69.36,0.3
+76ce92cc-b39c-4ed9-b17d-11c4d71470ff,2025-12-10T16:42:09.969550,Unknown,Timeout Error: Injected sleep in utils.py,0,3,205504,93.07,0.3
+4d2d37f7-c2ad-4b21-a3dd-c4066286c58a,2025-12-10T16:43:35.658868,Unknown,Logic Error: No comparison found to flip,0,3,230919,84.94,0.3
